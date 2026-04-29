@@ -1,2 +1,0 @@
-runtime ftplugin/sh.vim
-
