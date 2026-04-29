@@ -6,7 +6,9 @@ evaluate-commands %sh{
     printf "%s\n" "source '$plugins/plug.kak/rc/plug.kak'"
 }
 plug "https://github.com/andreyorst/plug.kak" noload
+plug "https://github.com/andreyorst/fzf.kak"
 
+map global user f ': fzf-mode<ret>' -docstring 'FZF mode'
 # use wayland clipboard
 hook global RegisterModified '"' %{ nop %sh{
   printf %s "$kak_main_reg_dquote" | wl-copy > /dev/null 2>&1 &
