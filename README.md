@@ -5,7 +5,7 @@ wm: river
 launcher: mew
 terminal: foot
 shell: yash
-editor: vi
+editor: kakoune
 notifications: mako
 ```
 
