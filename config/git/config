@@ -64,6 +64,7 @@
 	autoStash = true
 	updateRefs = true
 [sendemail]
+	sendmailCmd = msmtp
 	annotate = yes
 
 # vim: filetype=gitconfig
