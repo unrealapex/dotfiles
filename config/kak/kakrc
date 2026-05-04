@@ -30,6 +30,7 @@ add-highlighter global/ regex \b(TODO|FIXME|XXX|NOTE)\b 0:default+rb
 add-highlighter global/ number-lines
 add-highlighter global/ show-matching
 set-option global grepcmd 'rg --column'
+set-option global scrolloff 5,5
 map global normal '#' ":comment-line<ret>"
 eval %sh{kak-lsp}
 hook global WinSetOption filetype=(bash|rust|python|go|javascript|typescript|c|cpp) %{
