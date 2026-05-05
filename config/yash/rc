@@ -16,8 +16,8 @@ set +o le-prompt-sp
 
 # define some basic variables if missing
 : ${LOGNAME:=$(logname)} ${HOSTNAME:=$(uname -n)}
-YASH_PS1='${LOGNAME}@${HOSTNAME}:${${${PWD:/~/\~}##*/}:-$PWD} $ ' 
-YASH_PS1S='\fo.'
+PS1='${LOGNAME}@${HOSTNAME}:${${${PWD:/~/\~}##*/}:-$PWD} $ ' 
+PS1S='\fo.'
 PS1P='\fkt'
 PROMPT_COMMAND=()
 
