@@ -94,6 +94,7 @@ wireplumber
 wl-clipboard
 wlock
 wlr-randr
+xdg-user-dirs
 xorg-xkill
 yash
 yt-dlp
