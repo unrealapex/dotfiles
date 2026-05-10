@@ -39,13 +39,14 @@ clean() {
 		"$data_home"/themes -type l -delete
 }
 
+noclobber() {
+	# only copy file if target doesn't exist
+	[ ! -f "$2" ] && cp "$1" "$2"
+}
+
 secrets() {
-	secret_gitconfig="$config_home"/git/config.local
-	secret_msmtpconfig="$config_home"/msmtp/config
-	[ ! -f "$secret_gitconfig" ] && cp -n secrets/gitconfig.local \
-		"$secret_gitconfig"
-	[ ! -f "$secret_msmtpconfig" ] && cp -n secrets/msmtp.config.local \
-		"$secret_msmtpconfig"
+	noclobber secrets/gitconfig.local "$config_home"/git/config.local
+	noclobber secrets/msmtp.config.local "$config_home"/msmtp/config
 }
 
 finished() {
