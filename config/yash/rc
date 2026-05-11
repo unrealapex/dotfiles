@@ -95,7 +95,7 @@ alias h='fc -l'
 alias sudo='doas'
 # -R option is specified for POSIX vi
 alias view="kak -ro"
-# xdg aliases
+# xdg base directory specification aliases
 alias pidgin='pidgin --config="$XDG_DATA_HOME"/purple'
 alias mbsync='mbsync -c "$XDG_CONFIG_HOME"/isync/mbsyncrc'
 alias wget='wget --hsts-file="$XDG_CACHE_HOME/wget-hsts"'
