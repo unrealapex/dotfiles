@@ -169,6 +169,7 @@ riverctl rule-add -title "Minecraft*" tags "$((1 << 5))"
 riverctl rule-add -app-id "quake3e.x64" tags "$((1 << 5))"
 riverctl rule-add -app-id "quake3e.x64" fullscreen
 riverctl rule-add -app-id "tf_linux64" tags "$((1 << 5))"
+riverctl rule-add -app-id "tf2classified_linux64" tags "$((1 << 5))"
 riverctl rule-add -title "ULTRAKILL" tags "$((1 << 5))"
 riverctl rule-add -title "ULTRAKILL" fullscreen
 riverctl rule-add -title "Picture-in-Picture" float
