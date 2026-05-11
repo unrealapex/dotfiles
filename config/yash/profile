@@ -68,7 +68,6 @@ export MOZ_ENABLE_WAYLAND=1
 export GDK_BACKEND="wayland"
 export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
-DVTM_TERM=dvtm-256color
 
 PATH="$HOME/.local/bin:$CARGO_HOME/bin:$GOPATH/bin:/usr/local/lib/surfraw:$PATH"
 export PATH
