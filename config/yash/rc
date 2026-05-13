@@ -37,7 +37,7 @@ bindkey --vi-insert '\^R' emacs-search-backward-current
 # enable color for programs that support it
 if [ "${COLORTERM-}" = "truecolor" ] || [ "${COLORTERM-}" = "24bit" ] || \
   [ "$(tput colors 2>/dev/null || echo 0)" -ge 8 ]; then
-  ls() { command ls -G "$@"; }
+  ls() { command ls --color=auto "$@"; }
   grep() { command grep --color=auto "$@"; }
   fgrep() { command fgrep --color=auto "$@"; }
   egrep() { command egrep --color=auto "$@"; }
