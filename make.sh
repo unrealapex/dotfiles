@@ -58,9 +58,6 @@ main() {
 	install | all)
 		install
 		;;
-	xdg_user_dirs)
-		xdg_user_dirs
-		;;
 	create_dirs)
 		create_dirs
 		;;
