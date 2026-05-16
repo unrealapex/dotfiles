@@ -56,3 +56,19 @@ map global object f '<a-semicolon>lsp-object Function Method<ret>' -docstring 'L
 map global object t '<a-semicolon>lsp-object Class Interface Module Namespace Struct<ret>' -docstring 'LSP class or module'
 map global object d '<a-semicolon>lsp-diagnostic-object error warning<ret>' -docstring 'LSP errors and warnings'
 map global object D '<a-semicolon>lsp-diagnostic-object error<ret>' -docstring 'LSP errors'
+
+hook global BufSetOption filetype=(python) %{
+    set-option buffer lsp_servers %{
+        [ty]
+        args = ["server"]
+        root_globs = ["ty.toml", "pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", ".git", ".hg"]
+       [ruff]
+        args = ["server", "--quiet"]
+        root_globs = ["pyproject.toml", "setup.py", "poetry.lock", ".git", ".hg"]
+        settings_section = "_"
+        [ruff.settings._.globalSettings]
+        organizeImports = true
+        fixAll = true
+    }
+
+}
