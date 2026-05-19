@@ -62,7 +62,6 @@ poppler
 prettier
 profanity
 pulsemixer
-python-lsp-server
 ripgrep
 river-classic
 ruff
@@ -86,6 +85,7 @@ tree-sitter-markdown-doc
 tree-sitter-python
 tree-sitter-query
 tree-sitter-vimdoc
+ty
 unicode-emoji
 unzip
 vscode-langservers-extracted
