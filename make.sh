@@ -5,6 +5,7 @@ data_home=${XDG_DATA_HOME:-~/.local/share}
 bin_dir=~/.local/bin
 
 install() {
+    	create_dirs
 	link
 	secrets
 	finished
