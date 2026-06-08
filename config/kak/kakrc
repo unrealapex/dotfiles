@@ -14,6 +14,9 @@ hook global RegisterModified '"' %{ nop %sh{
   printf %s "$kak_main_reg_dquote" | wl-copy > /dev/null 2>&1 &
 }}
 
+hook global WinSetOption filetype=(git-commit|mail) %{
+    add-highlighter window/ column '%opt{autowrap_column}' default,red
+}
 map global normal P '!wl-paste -n<ret>'
 map global normal p '<a-!>wl-paste -n<ret>'
 map global normal R '|wl-paste -n<ret>'
