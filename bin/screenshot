@@ -43,9 +43,11 @@ answer=$(printf "copy\nsave" | mew)
 case "$answer" in
 	"copy")
 		wl-copy < "$tmp_file"
+		notify-send "screenshot: image copied"
 		;;
 	"save")
 		cp "$tmp_file" "$image_path"
+		notify-send "screenshot: image saved"
 		;;
 	*)
 		;;
