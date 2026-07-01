@@ -17,6 +17,8 @@ hook global RegisterModified '"' %{ nop %sh{
 hook global WinSetOption filetype=(git-commit|mail) %{
     add-highlighter window/ column '%opt{autowrap_column}' default,red
 }
+
+# NOTE: multi-cursor operations don't work when using system clipboard
 map global normal P '!wl-paste -n<ret>'
 map global normal p '<a-!>wl-paste -n<ret>'
 map global normal R '|wl-paste -n<ret>'
