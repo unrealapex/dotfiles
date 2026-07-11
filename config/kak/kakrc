@@ -1,3 +1,5 @@
+colorscheme merionette
+
 evaluate-commands %sh{
     plugins="$kak_config/plugins"
     mkdir -p "$plugins"
