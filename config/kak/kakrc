@@ -14,10 +14,10 @@ hook global WinSetOption filetype=(git-commit|mail) %{
     add-highlighter window/ column '%opt{autowrap_column}' default,red
 }
 
-map global normal y '<a-|>wl-copy > /dev/null 2>&1<ret>'
-map global normal P '!wl-paste -n<ret>'
-map global normal p '<a-!>wl-paste -n<ret>'
-map global normal R '|wl-paste -n<ret>'
+map global user y '<a-|>wl-copy > /dev/null 2>&1<ret>'
+map global user P '!wl-paste -n<ret>'
+map global user p '<a-!>wl-paste -n<ret>'
+map global user R '|wl-paste -n<ret>'
 
 map global insert <c-[> <esc>
 
