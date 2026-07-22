@@ -37,7 +37,7 @@ set-option global grepcmd 'rg --column'
 set-option global scrolloff 5,5
 map global normal '#' ":comment-line<ret>"
 eval %sh{kak-lsp}
-hook global WinSetOption filetype=(bash|rust|python|go|javascript|typescript|c|cpp) %{
+hook global WinSetOption filetype=(bash|rust|python|go|javascript|typescript|c|cpp|css|html) %{
     lsp-enable-window
 }
 
