@@ -111,6 +111,7 @@ alias -g N='>/dev/null 2>&1' N1='>/dev/null' N2='2>/dev/null'
 alias -g T='"$(fzf --walker=file,dir,hidden --reverse -m --prompt="select files > " --height=40%)"'
 alias cat='/usr/bin/bat'
 alias tar='tar -v'
+alias bc='bc -l'
 
 alias ci='git commit'
 alias co='git checkout'
