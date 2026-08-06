@@ -2,7 +2,7 @@
 
 # ensure profiles directory is created
 mozilla_dir="$HOME/.config/mozilla/"
-if [ ! -d  ]; then
+if [ ! -d "$mozilla_dir" ]; then
     sleep 5 && killall firefox &
     firefox -headless &
     wait
