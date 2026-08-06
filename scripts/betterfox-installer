@@ -8,7 +8,7 @@ if [ ! -d "$mozilla_dir" ]; then
 	wait
 fi
 
-default_profile=$(grep "Default=.*\.default*" "$HOME/.mozilla/firefox/profiles.ini" | cut -d"=" -f2)
+default_profile=$(grep "Default=.*\.default*" "$mozilla_dir/firefox/profiles.ini" | cut -d"=" -f2)
 profile_path=$(find $mozilla_dir/firefox/ -type d -name $default_profile)
 temp_file=$(mktemp)
 
