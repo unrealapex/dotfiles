@@ -17,7 +17,7 @@ curl https://raw.githubusercontent.com/yokoffing/Betterfox/main/user.js --output
 
 # append smooth scroll settings and betterfox overrides into user.js
 
-cat overrides.js smoothfox.js >>"$temp_file"
+cat overrides.js smoothfox.js >> "$temp_file"
 
 # move user.js to default firefox profile
 cp "$temp_file" "$profile_path"/user.js
