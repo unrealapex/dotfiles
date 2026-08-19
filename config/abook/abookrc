@@ -1,4 +1,4 @@
-set mutt_command=neomutt
+set mutt_command=aerc
 set address_style=us
 set use_colors=true
 
