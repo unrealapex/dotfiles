@@ -2,6 +2,7 @@
 
 ```
 wm: river
+bar: creek
 launcher: mew
 terminal: foot
 shell: yash
