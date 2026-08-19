@@ -180,7 +180,7 @@ riverctl default-layout rivertile
 rivertile -view-padding 4 -outer-padding 4 &
 
 riverctl spawn kanshi
-riverctl spawn "while date +'%Y-%m-%d %I:%M %p'; do sleep 1; done | dam"
+riverctl spawn "while date +'%Y-%m-%d %I:%M %p'; do sleep 1; done | creek -fn monospace:size=16 -fb 0xb03060 -ff 0xeeeeee -nf 0xbbbbbb -nb 0x0d0d0d"
 riverctl spawn "wbg ~/Pictures/sakura.png"
 riverctl spawn "playerctld daemon"
 riverctl spawn "swayidle -w  timeout 300 ${lockcmd}  timeout 600 'swaymsg "output * power off"'  resume 'swaymsg "output * power on"'  before-sleep ${lockcmd}"
