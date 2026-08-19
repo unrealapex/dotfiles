@@ -62,7 +62,6 @@ playerctl
 poppler
 prettier
 profanity
-pulsemixer
 ripgrep
 river-classic
 ruff
@@ -94,6 +93,7 @@ wbg
 wev
 wget2
 wine-staging
+wiremix
 wireplumber
 wl-clipboard
 wl-screenrec
