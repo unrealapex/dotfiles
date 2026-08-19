@@ -13,9 +13,7 @@ install() {
 
 create_dirs() {
 	xdg-user-dirs-update
-	mkdir -p "$data_home"/applications "$data_home"/themes \
-		"$data_home"/abook "$HOME"/projects "$HOME"/Pictures/Webcam \
-		"$HOME"/Pictures/Screenshots "$bin_dir"
+	mkdir -p "$data_home"/applications "$data_home"/themes  "$bin_dir"
 }
 
 link() {
