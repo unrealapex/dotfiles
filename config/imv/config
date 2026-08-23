@@ -1,0 +1,10 @@
+[options]
+overlay = true
+overlay_position_bottom = true
+
+[binds]
+y = exec wl-copy < "$imv_current_file"
+t = exec tesseract "$imv_current_file" - | wl-copy
+e = exec gimp "$imv_current_file"
+
+; vim: set commentsting=;\ %s
