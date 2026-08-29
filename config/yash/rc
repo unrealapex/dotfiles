@@ -16,10 +16,20 @@ set +o le-prompt-sp
 
 # define some basic variables if missing
 : ${LOGNAME:=$(logname)} ${HOSTNAME:=$(uname -n)}
-PS1='${${${PWD:/~/\~}##*/}:-$PWD} \$ '
+
+
+
+PS1='${${${PWD:/~/\~}##*/}:-$PWD} ${color}\$\fd '
+
 PS1S='\fo.'
 PS1P='\fkt'
-PROMPT_COMMAND=()
+PROMPT_COMMAND=(exit_color)
+
+
+exit_color() {
+    [ $? -eq 0 ] &&  color=\\fg
+    ! [ $? -eq 0 ] &&  color=\\fr
+}
 
 HISTFILE="$XDG_STATE_HOME"/yash/history
 HISTSIZE=5000
