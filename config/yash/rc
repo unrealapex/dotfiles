@@ -19,17 +19,13 @@ set +o le-prompt-sp
 
 
 
-PS1='${${${PWD:/~/\~}##*/}:-$PWD} ${color}\$\fd '
+PS1='${${${PWD:/~/\~}##*/}:-$PWD} ${{{?/0/}:+\\fr.}:-\\fg.}\$\fd '
 
 PS1S='\fo.'
 PS1P='\fkt'
-PROMPT_COMMAND=(exit_color)
+PROMPT_COMMAND=()
 
 
-exit_color() {
-    [ $? -eq 0 ] &&  color=\\fg
-    ! [ $? -eq 0 ] &&  color=\\fr
-}
 
 HISTFILE="$XDG_STATE_HOME"/yash/history
 HISTSIZE=5000
