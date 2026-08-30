@@ -41,6 +41,14 @@ hook global WinSetOption filetype=(sh|bash|rust|python|go|javascript|typescript|
     lsp-enable-window
 }
 
+hook global BufOpenFile .* %{
+    modeline-parse
+}
+
+hook global BufWritePost .* %{
+    modeline-parse
+}
+
 set-option global modelinefmt "%opt{lsp_modeline} %opt{modelinefmt}"
 
 map global user l ':enter-user-mode lsp<ret>' -docstring 'LSP mode'
