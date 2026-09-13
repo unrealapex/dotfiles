@@ -49,6 +49,7 @@ lua
 lua-language-server
 mako
 man-pages
+man-pages-devel
 mozc
 mpv
 mpv-mpris
