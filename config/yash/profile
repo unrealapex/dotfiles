@@ -76,7 +76,7 @@ export PATH
 # TODO: figure out why keychain isn't automatically managing keys
 eval "$(keychain --eval --ignore-missing --nogui --ssh-allow-gpg --dir "$XDG_RUNTIME_DIR" --absolute)"
 
-ly() {
+start_wayland() {
 	[ -n "${DISPLAY-}" ] && return 1
 	printf 'start wayland? [Y/n]: '
 	read answer
@@ -93,7 +93,7 @@ ly() {
 
 # handle tty output of linux and bsd terminals
 if [ "$(tty)" = "/dev/tty1" ] || [ "$(tty)" = "/dev/ttyv0" ]  || [ "$(tty)" = "/dev/ttyC0" ]; then
-	ly
+	start_wayland
 fi
 
 # vim: filetype=sh
