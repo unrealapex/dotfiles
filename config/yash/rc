@@ -98,7 +98,6 @@ alias mv='mv -iv'
 alias rm='rm -iv'
 alias j='jobs -l'
 alias h='fc -l'
-alias sudo='doas'
 # -R option is specified for POSIX vi
 alias view="kak -ro"
 # xdg base directory specification aliases
