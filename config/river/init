@@ -115,7 +115,7 @@ riverctl map normal Alt Space spawn "mew-run-desktop"
 riverctl map normal Super Period spawn "mew-emoji"
 riverctl map normal Alt Tab focus-previous-tags
 
-lockcmd="wlock -c 000000 -a 0d0d0d -i 000000 -f 770000"
+lockcmd="waylock"
 riverctl map normal Super+Shift X spawn "${lockcmd}"
 
 # Various media key mapping examples for both normal and locked mode which do
