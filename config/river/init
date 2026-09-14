@@ -156,11 +156,12 @@ riverctl rule-add -app-id "zenity" float
 riverctl rule-add -app-id "Firefox" tags "$((1 << 1))"
 riverctl rule-add -app-id "chromium" tags "$((1 << 1))"
 riverctl rule-add -app-id "vesktop" tags "$((1 << 2))"
+riverctl rule-add -app-id "discord" tags "$((1 << 2))"
 riverctl rule-add -app-id "org.gajim.Gajim" tags "$((1 << 2))"
 riverctl rule-add -app-id "steam" tags "$((1 << 4))"
 riverctl rule-add -app-id "org.prismlauncher.PrismLauncher" tags "$((1 << 4))"
 riverctl rule-add -app-id "heroic" tags "$((1 << 4))"
-games="steam_app_* tf_linux64 quake3e.x64 tf2classified_linux64  Minecraft* velocidrone.x86_64"
+games="steam_app_* tf_linux64 quake3e.x64 tf2classified_linux64  Minecraft* velocidrone.x86_64 cs2 openarena.x86_64"
 
 for game in $games; do
     riverctl rule-add -app-id $game  tags "$((1 << 5))"
