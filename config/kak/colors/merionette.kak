@@ -1,6 +1,7 @@
 # merionette theme
 
 # This was ported from helix
+# TODO: add terminal colorscheme
 
 evaluate-commands %sh{
 
