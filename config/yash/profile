@@ -82,7 +82,7 @@ start_wayland() {
 
 	case "$answer" in
 		[Yy]*|"")
-			river
+			dbus-run-session river
 			;;
 		*)
 			:
