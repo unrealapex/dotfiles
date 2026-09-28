@@ -125,9 +125,6 @@ alias st='git status --short --branch --show-stash'
 alias up='git pull'
 alias br='git branch'
 
-# handle programs that incorrectly read EDITOR instead of VISUAL
-alias pass="EDITOR=$VISUAL pass"
-
 alias cd='pushd --remove-duplicates --default-directory=$HOME'
 alias -- -='cd -'
 
