@@ -34,8 +34,6 @@ export XMODIFIERS=@im=fcitx
 
 export WWW_HOME='https://lite.duckduckgo.com/lite'
 
-export PASSWORD_STORE_CLIP_TIME=15
-export PASSWORD_STORE_GENERATED_LENGTH=64
 export CLICOLOR=1
 
 # xdg compliance
